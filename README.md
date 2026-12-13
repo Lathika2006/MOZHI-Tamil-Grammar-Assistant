@@ -301,4 +301,4 @@ No licence has been added to this repository yet. Until one is added, no permiss
 - **Models:** [IndicBERT v2](https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only) (AI4Bharat), [multilingual-E5-base](https://huggingface.co/intfloat/multilingual-e5-base) and [Qwen3-8B-AWQ](https://huggingface.co/Qwen/Qwen3-8B-AWQ) (Qwen).
 - **Software:** PyTorch, Transformers, scikit-learn, vLLM, ChromaDB, LangGraph and FastAPI.
 
-The knowledge base, the code and the test sentences were prepared with the help of an AI assistant.
+
