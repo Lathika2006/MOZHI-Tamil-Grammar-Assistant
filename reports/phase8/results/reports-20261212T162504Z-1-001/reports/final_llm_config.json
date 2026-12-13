@@ -1,0 +1,81 @@
+{
+ "model": "qwen3_8b",
+ "model_spec": {
+  "key": "qwen3_8b",
+  "name": "Qwen3-8B (non-thinking mode)",
+  "family": "qwen3",
+  "awq_id": "Qwen/Qwen3-8B-AWQ",
+  "awq_revision": "4da05a8edb55c6046cce958586c33b61da07bb79",
+  "base_id": "Qwen/Qwen3-8B",
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "params_b": 8.19,
+  "awq_gb": 6.1,
+  "base_gb": 16.38,
+  "license": "apache-2.0",
+  "license_note": "Apache-2.0: research and commercial use permitted (keep licence and notices)",
+  "chat_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "backend": "vllm",
+ "quantization": "awq",
+ "r": 5,
+ "architecture": "two_stage",
+ "r_rule": "best dev grapheme F0.5 for B4; within 0.01 -> smaller R (fewer prompt tokens)",
+ "conditions": [
+  "B0",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5"
+ ],
+ "explain_conditions": [
+  "B4",
+  "B3"
+ ],
+ "prompt_version": "234928039e64",
+ "decoding": {
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "seed": 20261211,
+  "max_tokens": {
+   "A": 384,
+   "B": 900,
+   "S": 2048,
+   "JUDGE": 400
+  }
+ },
+ "gen_logic": "8.0.0-a",
+ "inference": {
+  "attention_backend": "TRITON_ATTN",
+  "max_model_len": 10240,
+  "gpu_memory_utilization": 0.88,
+  "max_num_seqs": 32,
+  "enforce_eager": false,
+  "enable_prefix_caching": true,
+  "hf_batch_size": 4
+ },
+ "fingerprints": {
+  "eval_set": "bd00f8b090f36601",
+  "evidence": "7b6a3c248b4cdc11",
+  "preds": "bac8aa31cf55d857",
+  "lexicon": "29039f5398aec8ae",
+  "rag_final_config": "9e6290a4d74595ba"
+ },
+ "selection": {
+  "selected": "qwen3_8b",
+  "eligible": [
+   "qwen25_7b",
+   "qwen3_8b"
+  ],
+  "rule": "exclude JSON validity < 0.95 or false-correction rate > 0.20 (dev, condition B4, R=5); best dev grapheme F0.5; within 0.02 -> faster (median seconds per input), then more permissive licence"
+ },
+ "dev_r": {
+  "3": 0.16509433962264153,
+  "5": 0.20408163265306123,
+  "10": 0.17241379310344826
+ },
+ "fingerprint": "6d951b3ca5576402",
+ "frozen_utc": "2026-12-12T05:23:08Z"
+}

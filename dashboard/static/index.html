@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOZHI · Tamil grammar</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip"></a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#check"><span class="brand-ta" lang="ta">மொழி</span><span class="brand-en">MOZHI</span></a>
+    <nav aria-label="Pages">
+      <a href="#check" data-page="check" data-t="nav_check"></a>
+      <a href="#results" data-page="results" data-t="nav_results"></a>
+      <a href="#about" data-page="about" data-t="nav_about"></a>
+    </nav>
+    <div class="tools">
+      <button id="lang" type="button"></button>
+      <button id="theme" type="button" data-t="theme"></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section id="page-check">
+    <h1 data-t="h_check"></h1>
+    <fieldset class="modes"><legend data-t="choose_mode"></legend>
+      <label class="mode"><input type="radio" name="mode" value="rules_only" checked><span><b data-t="m_rules"></b><small data-t="m_rules_d"></small><i class="state ok" data-t="s_ready"></i></span></label>
+      <label class="mode"><input type="radio" name="mode" value="full_ai"><span><b data-t="m_full"></b><small data-t="m_full_d"></small><i class="state" id="ai-state"></i></span></label>
+      <label class="mode"><input type="radio" name="mode" value="replay"><span><b data-t="m_replay"></b><small data-t="m_replay_d"></small><i class="state ok" data-t="s_saved"></i></span></label>
+    </fieldset>
+
+    <form id="form" autocomplete="off">
+      <label for="text" data-t="enter"></label>
+      <textarea id="text" lang="ta" rows="2" maxlength="5000" spellcheck="false"></textarea>
+      <div class="row">
+        <button class="primary" id="go" type="submit" data-t="go"></button>
+        <span id="count" class="muted"></span>
+        <span class="spacer"></span>
+        <span id="samples"><span class="muted" data-t="try"></span></span>
+      </div>
+    </form>
+    <div id="library" hidden></div>
+
+    <div id="progress" aria-live="polite" hidden></div>
+    <div id="error" role="alert" hidden></div>
+    <div id="result" aria-live="polite"></div>
+  </section>
+
+  <section id="page-results" hidden></section>
+  <section id="page-about" hidden></section>
+</main>
+<footer><div class="wrap">
+  <p data-t="f_prototype"></p>
+  <p data-t="f_ai_content"></p>
+  <p data-t="f_no_guarantee"></p>
+</div></footer>
+<noscript>This page needs JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>

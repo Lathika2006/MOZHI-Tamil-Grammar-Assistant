@@ -1,0 +1,2506 @@
+{
+ "check": "end to end",
+ "simulated": false,
+ "note": "software check, not an accuracy result; nothing was reviewed by a Tamil expert",
+ "started": "2026-12-13T15:44:10Z",
+ "minutes": 10.4,
+ "worker": {
+  "state": "online",
+  "busy": false,
+  "real_model": true,
+  "llm": "ready",
+  "hardware": "Kaggle, Tesla T4",
+  "versions": {
+   "app": "10.0.0",
+   "graph": "9.0.1",
+   "pipeline": "8.2.0"
+  }
+ },
+ "checks": {
+  "duplicate_not_sent_twice": true,
+  "interruption_and_recovery": null
+ },
+ "sentences_passed": 10,
+ "n": 10,
+ "passed": false,
+ "rows": [
+  {
+   "id": "N1",
+   "text": "நேற்று மாலை பலத்த மழை பெய்தது",
+   "expected_by_ai_assistant": "no change",
+   "how": "HTTP backend",
+   "passed": true,
+   "problems": [],
+   "seconds": 41.8,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:44:43Z",
+     "attempt": 1
+    },
+    "sources": {},
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154410-1336963f7524",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0001,
+      "classify": 0.0534,
+      "apply_rules": 0.0001,
+      "retrieve": 0.074,
+      "correct_llm": 25.3791,
+      "merge_validate": 0.0001,
+      "assemble": 0.0001,
+      "total": 25.5069
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "நேற்று மாலை பலத்த மழை பெய்தது",
+      "corrected_text": "நேற்று மாலை பலத்த மழை பெய்தது",
+      "status": "no_error_found",
+      "message": {
+       "ta": "பிழை எதுவும் கண்டறியப்படவில்லை; ஆனால் இது உறுதி அல்ல.",
+       "en": "No error was found. This is not a guarantee that the sentence is correct."
+      },
+      "detected_categories": [],
+      "errors": [],
+      "possible_errors": [],
+      "uncertainty": {
+       "level": "medium",
+       "reasons": []
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-MY-003",
+        "MZ-SL-010",
+        "MZ-VA-011",
+        "MZ-KN-003",
+        "MZ-SL-008",
+        "MZ-EZ-001",
+        "MZ-VA-007",
+        "MZ-SL-009",
+        "MZ-VA-009",
+        "MZ-VD-014"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "no_error_found",
+      "message": {
+       "ta": "பிழை எதுவும் கண்டறியப்படவில்லை; ஆனால் இது உறுதி அல்ல.",
+       "en": "No error was found. This is not a guarantee that the sentence is correct."
+      },
+      "original_text": "நேற்று மாலை பலத்த மழை பெய்தது",
+      "corrected_text": "நேற்று மாலை பலத்த மழை பெய்தது",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "நேற்று மாலை பலத்த மழை பெய்தது",
+      "items": [],
+      "possible_errors": [],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N2",
+   "text": "நான் கடிதத்தை கொடுத்தேன்",
+   "expected_by_ai_assistant": "கடிதத்தைக்",
+   "how": "HTTP backend",
+   "passed": true,
+   "problems": [],
+   "seconds": 43.0,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:45:26Z",
+     "attempt": 1
+    },
+    "sources": {
+     "1": {
+      "cited": "S20 (6.1.5 (i): …); S24 (TN Class 8, … 7.5: …); S12; S07",
+      "sources": [
+       {
+        "id": "S20",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm"
+        ]
+       },
+       {
+        "id": "S24",
+        "text": "Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6"
+        ]
+       },
+       {
+        "id": "S12",
+        "text": "Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4",
+         "https://tnschools.gov.in/scert?lang=en"
+        ]
+       },
+       {
+        "id": "S07",
+        "text": "A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy.",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm",
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm"
+        ]
+       }
+      ]
+     }
+    },
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154452-aacf32a39c9b",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0001,
+      "classify": 0.0449,
+      "apply_rules": 0.0001,
+      "reclassify": 0.0411,
+      "retrieve": 0.066,
+      "correct_llm": 24.4676,
+      "merge_validate": 0.0002,
+      "explain": 0.0,
+      "assemble": 0.0009,
+      "total": 24.6209
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "நான் கடிதத்தை கொடுத்தேன்",
+      "corrected_text": "நான் கடிதத்தைக் கொடுத்தேன்",
+      "status": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "detected_categories": [
+       {
+        "category": "SE_VA",
+        "detected_by": [
+         "rule"
+        ],
+        "classifier_probability": 0.048995
+       }
+      ],
+      "errors": [
+       {
+        "error_id": 1,
+        "error_category": "SE_VA",
+        "incorrect_text": "கடிதத்தை",
+        "corrected_text": "கடிதத்தைக்",
+        "error_location": {
+         "char_start": 5,
+         "char_end": 13,
+         "word_start": 1,
+         "word_end": 2
+        },
+        "source": "rule",
+        "correction_status": "rule_based",
+        "explanation_tamil": "\"கடிதத்தை\" – இரண்டாம் வேற்றுமை உருபு 'ஐ'. அடுத்த சொல் \"கொடுத்தேன்\" வல்லின எழுத்தான 'க' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'க்' மிகும். இந்த வாக்கியத்தில் அந்த 'க்' விடுபட்டுள்ளது; சரியான வடிவம் \"கடிதத்தைக் கொடுத்தேன்\".",
+        "explanation_status": "rule_template",
+        "applicable_rule": {
+         "rule_id": "MZ-VA-001",
+         "title_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படும்போது வல்லினம் மிகும்",
+         "title_en": "Doubling after the accusative marker -ai",
+         "rule_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால், இன வல்லின மெய் மிகும்.",
+         "summary_en": "After an overt accusative -ai, a following க/ச/த/ப-initial word triggers doubling (பாடத்தைப் படித்தான்).",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "கடிதத்தை + கொடுத்தேன்",
+         "இரண்டாம் வேற்றுமை உருபு 'ஐ' + வல்லினம் 'க' → 'க்' மிகும்",
+         "கடிதத்தை + க் + கொடுத்தேன் = கடிதத்தைக் கொடுத்தேன்"
+        ],
+        "rule_id": "MZ-VA-001",
+        "source_reference": "S20 (6.1.5 (i): …); S24 (TN Class 8, … 7.5: …); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+        "rule_also_retrieved": false
+       }
+      ],
+      "possible_errors": [],
+      "uncertainty": {
+       "level": "low",
+       "reasons": []
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "reclassify",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "explain",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-WG-010",
+        "MZ-VA-002",
+        "MZ-VD-006",
+        "MZ-VA-003",
+        "MZ-NW-001",
+        "MZ-SL-003",
+        "MZ-MY-004",
+        "MZ-VA-004",
+        "MZ-EZ-004",
+        "MZ-VD-010"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "original_text": "நான் கடிதத்தை கொடுத்தேன்",
+      "corrected_text": "நான் கடிதத்தைக் கொடுத்தேன்",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "நான் கடிதத்தைக் கொடுத்தேன்",
+      "items": [
+       {
+        "error_id": 1,
+        "incorrect_text": "கடிதத்தை",
+        "corrected_text": "கடிதத்தைக்",
+        "location": {
+         "char_start": 5,
+         "char_end": 13,
+         "word_start": 1,
+         "word_end": 2
+        },
+        "category": {
+         "code": "SE_VA",
+         "name_en": "Vallina Mei Addition",
+         "name_ta": "SE_VA – வல்லின மெய் சேர்க்கை தொடர்பான சந்திப் பிழை"
+        },
+        "correction": {
+         "origin": "rule",
+         "label": {
+          "code": "rule_based",
+          "en": "Rule-based correction",
+          "ta": "விதி அடிப்படையிலான திருத்தம்"
+         },
+         "warning": null,
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "rule_based",
+         "visibility": "shown",
+         "toggle": null,
+         "message": null,
+         "warnings": [],
+         "text_ta": "\"கடிதத்தை\" – இரண்டாம் வேற்றுமை உருபு 'ஐ'. அடுத்த சொல் \"கொடுத்தேன்\" வல்லின எழுத்தான 'க' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'க்' மிகும். இந்த வாக்கியத்தில் அந்த 'க்' விடுபட்டுள்ளது; ஒற்றுடன் வரும் வடிவம் \"கடிதத்தைக்\".",
+         "steps": [
+          "கடிதத்தை + கொடுத்தேன்",
+          "இரண்டாம் வேற்றுமை உருபு 'ஐ' + வல்லினம் 'க' → 'க்' மிகும்",
+          "கடிதத்தை + க் = கடிதத்தைக்"
+         ],
+         "rule": {
+          "rule_id": "MZ-VA-001",
+          "title_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படும்போது வல்லினம் மிகும்",
+          "title_en": "Doubling after the accusative marker -ai",
+          "rule_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால், இன வல்லின மெய் மிகும்.",
+          "summary_en": "After an overt accusative -ai, a following க/ச/த/ப-initial word triggers doubling (பாடத்தைப் படித்தான்).",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-VA-001",
+         "source_reference": "S20 (6.1.5 (i): …); S24 (TN Class 8, … 7.5: …); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+         "rule_chosen_by": "matched_rule",
+         "scope_note": {
+          "code": "joining_only",
+          "en": "This rule checks only how the two words are joined, not their spelling.",
+          "ta": "இந்த விதி இரு சொற்களும் சேரும் இடத்தை மட்டுமே சரிபார்க்கிறது; சொற்களின் எழுத்துப்பிழையைச் சரிபார்க்கவில்லை."
+         }
+        }
+       }
+      ],
+      "possible_errors": [],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N3",
+   "text": "தபால்காரர் வீட்டுக்கு கடிதம் கொண்டுவந்தார்",
+   "expected_by_ai_assistant": "வீட்டுக்குக்",
+   "how": "HTTP backend",
+   "passed": true,
+   "problems": [],
+   "seconds": 49.7,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:46:17Z",
+     "attempt": 1
+    },
+    "sources": {
+     "1": {
+      "cited": "S20 (6.1.5 (ii): …); S24 (TN Class 8, … 7.5); S12; S07",
+      "sources": [
+       {
+        "id": "S20",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm"
+        ]
+       },
+       {
+        "id": "S24",
+        "text": "Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6"
+        ]
+       },
+       {
+        "id": "S12",
+        "text": "Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4",
+         "https://tnschools.gov.in/scert?lang=en"
+        ]
+       },
+       {
+        "id": "S07",
+        "text": "A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy.",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm",
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm"
+        ]
+       }
+      ]
+     }
+    },
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154535-baa905c21aa6",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0001,
+      "classify": 0.0535,
+      "apply_rules": 0.0001,
+      "reclassify": 0.0548,
+      "retrieve": 0.0755,
+      "correct_llm": 32.3254,
+      "merge_validate": 0.0001,
+      "explain": 0.0,
+      "assemble": 0.0006,
+      "total": 32.5101
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "தபால்காரர் வீட்டுக்கு கடிதம் கொண்டுவந்தார்",
+      "corrected_text": "தபால்காரர் வீட்டுக்குக் கடிதம் கொண்டுவந்தார்",
+      "status": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "detected_categories": [
+       {
+        "category": "SE_VA",
+        "detected_by": [
+         "rule"
+        ],
+        "classifier_probability": 0.005886
+       }
+      ],
+      "errors": [
+       {
+        "error_id": 1,
+        "error_category": "SE_VA",
+        "incorrect_text": "வீட்டுக்கு",
+        "corrected_text": "வீட்டுக்குக்",
+        "error_location": {
+         "char_start": 11,
+         "char_end": 21,
+         "word_start": 1,
+         "word_end": 2
+        },
+        "source": "rule",
+        "correction_status": "rule_based",
+        "explanation_tamil": "\"வீட்டுக்கு\" – நான்காம் வேற்றுமை உருபு 'கு'. அடுத்த சொல் \"கடிதம்\" வல்லின எழுத்தான 'க' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'க்' மிகும். இந்த வாக்கியத்தில் அந்த 'க்' விடுபட்டுள்ளது; சரியான வடிவம் \"வீட்டுக்குக் கடிதம்\".",
+        "explanation_status": "rule_template",
+        "applicable_rule": {
+         "rule_id": "MZ-VA-002",
+         "title_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படும்போது வல்லினம் மிகும்",
+         "title_en": "Doubling after the dative marker -ku",
+         "rule_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால் இன வல்லின மெய் மிகும்.",
+         "summary_en": "After an overt dative -ku, a following க/ச/த/ப-initial word triggers doubling (பள்ளிக்குச் சென்றான், எனக்குத் தெரியும்).",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "வீட்டுக்கு + கடிதம்",
+         "நான்காம் வேற்றுமை உருபு 'கு' + வல்லினம் 'க' → 'க்' மிகும்",
+         "வீட்டுக்கு + க் + கடிதம் = வீட்டுக்குக் கடிதம்"
+        ],
+        "rule_id": "MZ-VA-002",
+        "source_reference": "S20 (6.1.5 (ii): …); S24 (TN Class 8, … 7.5); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+        "rule_also_retrieved": false
+       }
+      ],
+      "possible_errors": [],
+      "uncertainty": {
+       "level": "low",
+       "reasons": []
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "reclassify",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "explain",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-WG-010",
+        "MZ-MY-007",
+        "MZ-NW-001",
+        "MZ-NW-003",
+        "MZ-MY-004",
+        "MZ-SL-007",
+        "MZ-SL-005",
+        "MZ-WG-014",
+        "MZ-SL-003",
+        "MZ-WG-012"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "original_text": "தபால்காரர் வீட்டுக்கு கடிதம் கொண்டுவந்தார்",
+      "corrected_text": "தபால்காரர் வீட்டுக்குக் கடிதம் கொண்டுவந்தார்",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "தபால்காரர் வீட்டுக்குக் கடிதம் கொண்டுவந்தார்",
+      "items": [
+       {
+        "error_id": 1,
+        "incorrect_text": "வீட்டுக்கு",
+        "corrected_text": "வீட்டுக்குக்",
+        "location": {
+         "char_start": 11,
+         "char_end": 21,
+         "word_start": 1,
+         "word_end": 2
+        },
+        "category": {
+         "code": "SE_VA",
+         "name_en": "Vallina Mei Addition",
+         "name_ta": "SE_VA – வல்லின மெய் சேர்க்கை தொடர்பான சந்திப் பிழை"
+        },
+        "correction": {
+         "origin": "rule",
+         "label": {
+          "code": "rule_based",
+          "en": "Rule-based correction",
+          "ta": "விதி அடிப்படையிலான திருத்தம்"
+         },
+         "warning": null,
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "rule_based",
+         "visibility": "shown",
+         "toggle": null,
+         "message": null,
+         "warnings": [],
+         "text_ta": "\"வீட்டுக்கு\" – நான்காம் வேற்றுமை உருபு 'கு'. அடுத்த சொல் \"கடிதம்\" வல்லின எழுத்தான 'க' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'க்' மிகும். இந்த வாக்கியத்தில் அந்த 'க்' விடுபட்டுள்ளது; ஒற்றுடன் வரும் வடிவம் \"வீட்டுக்குக்\".",
+         "steps": [
+          "வீட்டுக்கு + கடிதம்",
+          "நான்காம் வேற்றுமை உருபு 'கு' + வல்லினம் 'க' → 'க்' மிகும்",
+          "வீட்டுக்கு + க் = வீட்டுக்குக்"
+         ],
+         "rule": {
+          "rule_id": "MZ-VA-002",
+          "title_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படும்போது வல்லினம் மிகும்",
+          "title_en": "Doubling after the dative marker -ku",
+          "rule_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால் இன வல்லின மெய் மிகும்.",
+          "summary_en": "After an overt dative -ku, a following க/ச/த/ப-initial word triggers doubling (பள்ளிக்குச் சென்றான், எனக்குத் தெரியும்).",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-VA-002",
+         "source_reference": "S20 (6.1.5 (ii): …); S24 (TN Class 8, … 7.5); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+         "rule_chosen_by": "matched_rule",
+         "scope_note": {
+          "code": "joining_only",
+          "en": "This rule checks only how the two words are joined, not their spelling.",
+          "ta": "இந்த விதி இரு சொற்களும் சேரும் இடத்தை மட்டுமே சரிபார்க்கிறது; சொற்களின் எழுத்துப்பிழையைச் சரிபார்க்கவில்லை."
+         }
+        }
+       }
+      ],
+      "possible_errors": [],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N4",
+   "text": "எந்த புத்தகம் உனக்கு பிடிக்கும்",
+   "expected_by_ai_assistant": "எந்தப், உனக்குப்",
+   "how": "HTTP backend",
+   "passed": true,
+   "problems": [],
+   "seconds": 46.4,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:47:03Z",
+     "attempt": 1
+    },
+    "sources": {
+     "1": {
+      "cited": "S20 (6.1.1); S21 (6.2.1); S24 (TN Class 8, … 7.5: …); S12; S04",
+      "sources": [
+       {
+        "id": "S20",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm"
+        ]
+       },
+       {
+        "id": "S21",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.2 வல்லினம் மிகா இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214662.htm"
+        ]
+       },
+       {
+        "id": "S24",
+        "text": "Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6"
+        ]
+       },
+       {
+        "id": "S12",
+        "text": "Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4",
+         "https://tnschools.gov.in/scert?lang=en"
+        ]
+       },
+       {
+        "id": "S04",
+        "text": "C02113 எழுத்து இலக்கணத்தின் அமைப்பு (lesson summary) — Tamil Virtual Academy (தமிழ் இணையக் கல்விக்கழகம்).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0211/html/c02113e.htm"
+        ]
+       }
+      ]
+     },
+     "2": {
+      "cited": "S20 (6.1.5 (ii): …); S24 (TN Class 8, … 7.5); S12; S07",
+      "sources": [
+       {
+        "id": "S20",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm"
+        ]
+       },
+       {
+        "id": "S24",
+        "text": "Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6"
+        ]
+       },
+       {
+        "id": "S12",
+        "text": "Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4",
+         "https://tnschools.gov.in/scert?lang=en"
+        ]
+       },
+       {
+        "id": "S07",
+        "text": "A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy.",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm",
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm"
+        ]
+       }
+      ]
+     }
+    },
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154625-5e87c947ad6c",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0,
+      "classify": 0.043,
+      "apply_rules": 0.0001,
+      "reclassify": 0.0474,
+      "retrieve": 0.0704,
+      "correct_llm": 27.1154,
+      "merge_validate": 0.0002,
+      "explain": 0.0001,
+      "assemble": 0.0019,
+      "total": 27.2785
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "எந்த புத்தகம் உனக்கு பிடிக்கும்",
+      "corrected_text": "எந்தப் புத்தகம் உனக்குப் பிடிக்கும்",
+      "status": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "detected_categories": [
+       {
+        "category": "SE_VA",
+        "detected_by": [
+         "rule"
+        ],
+        "classifier_probability": 0.013687
+       }
+      ],
+      "errors": [
+       {
+        "error_id": 1,
+        "error_category": "SE_VA",
+        "incorrect_text": "எந்த",
+        "corrected_text": "எந்தப்",
+        "error_location": {
+         "char_start": 0,
+         "char_end": 4,
+         "word_start": 0,
+         "word_end": 1
+        },
+        "source": "rule",
+        "correction_status": "rule_based",
+        "explanation_tamil": "\"எந்த\" – சுட்டு/வினாச் சொல். அடுத்த சொல் \"புத்தகம்\" வல்லின எழுத்தான 'ப' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'ப்' மிகும். இந்த வாக்கியத்தில் அந்த 'ப்' விடுபட்டுள்ளது; சரியான வடிவம் \"எந்தப் புத்தகம்\".",
+        "explanation_status": "rule_template",
+        "applicable_rule": {
+         "rule_id": "MZ-VA-003",
+         "title_ta": "சுட்டு, வினா அடிச் சொற்களுக்குப் பின் வல்லினம் மிகும் (அந்த, இந்த, எந்த, அப்படி, இங்கு...)",
+         "title_en": "Doubling after demonstrative and interrogative bases (அந்த, இந்த, எந்த, அப்படி, இங்கு …)",
+         "rule_ta": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+         "summary_en": "After demonstrative/interrogative bases (அ, இ, எ and அந்த, இந்த, எந்த, அப்படி, இப்படி, எப்படி, அங்கு, இங்கு, எங்கு) a following hard consonant doubles.",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "எந்த + புத்தகம்",
+         "சுட்டு/வினாச் சொல் + வல்லினம் 'ப' → 'ப்' மிகும்",
+         "எந்த + ப் + புத்தகம் = எந்தப் புத்தகம்"
+        ],
+        "rule_id": "MZ-VA-003",
+        "source_reference": "S20 (6.1.1); S21 (6.2.1); S24 (TN Class 8, … 7.5: …); S12; S04 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S21] C0214 புணர்ச்சி – 2, பாடம் 6.2 வல்லினம் மிகா இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214662.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S04] C02113 எழுத்து இலக்கணத்தின் அமைப்பு (lesson summary) — Tamil Virtual Academy (தமிழ் இணையக் கல்விக்கழகம்). URL: https://www.tamilvu.org/courses/degree/c021/c0211/html/c02113e.htm [sources: S20, S21, S24, S12, S04]",
+        "rule_also_retrieved": true
+       },
+       {
+        "error_id": 2,
+        "error_category": "SE_VA",
+        "incorrect_text": "உனக்கு",
+        "corrected_text": "உனக்குப்",
+        "error_location": {
+         "char_start": 14,
+         "char_end": 20,
+         "word_start": 2,
+         "word_end": 3
+        },
+        "source": "rule",
+        "correction_status": "rule_based",
+        "explanation_tamil": "\"உனக்கு\" – நான்காம் வேற்றுமை உருபு 'கு'. அடுத்த சொல் \"பிடிக்கும்\" வல்லின எழுத்தான 'ப' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'ப்' மிகும். இந்த வாக்கியத்தில் அந்த 'ப்' விடுபட்டுள்ளது; சரியான வடிவம் \"உனக்குப் பிடிக்கும்\".",
+        "explanation_status": "rule_template",
+        "applicable_rule": {
+         "rule_id": "MZ-VA-002",
+         "title_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படும்போது வல்லினம் மிகும்",
+         "title_en": "Doubling after the dative marker -ku",
+         "rule_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால் இன வல்லின மெய் மிகும்.",
+         "summary_en": "After an overt dative -ku, a following க/ச/த/ப-initial word triggers doubling (பள்ளிக்குச் சென்றான், எனக்குத் தெரியும்).",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "உனக்கு + பிடிக்கும்",
+         "நான்காம் வேற்றுமை உருபு 'கு' + வல்லினம் 'ப' → 'ப்' மிகும்",
+         "உனக்கு + ப் + பிடிக்கும் = உனக்குப் பிடிக்கும்"
+        ],
+        "rule_id": "MZ-VA-002",
+        "source_reference": "S20 (6.1.5 (ii): …); S24 (TN Class 8, … 7.5); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+        "rule_also_retrieved": false
+       }
+      ],
+      "possible_errors": [],
+      "uncertainty": {
+       "level": "low",
+       "reasons": []
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "reclassify",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "explain",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-WG-010",
+        "MZ-VA-003",
+        "MZ-VD-002",
+        "MZ-WG-001",
+        "MZ-EZ-009",
+        "MZ-VD-011",
+        "MZ-SL-005",
+        "MZ-VD-001",
+        "MZ-SL-009",
+        "MZ-VA-008"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "original_text": "எந்த புத்தகம் உனக்கு பிடிக்கும்",
+      "corrected_text": "எந்தப் புத்தகம் உனக்குப் பிடிக்கும்",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "எந்தப் புத்தகம் உனக்குப் பிடிக்கும்",
+      "items": [
+       {
+        "error_id": 1,
+        "incorrect_text": "எந்த",
+        "corrected_text": "எந்தப்",
+        "location": {
+         "char_start": 0,
+         "char_end": 4,
+         "word_start": 0,
+         "word_end": 1
+        },
+        "category": {
+         "code": "SE_VA",
+         "name_en": "Vallina Mei Addition",
+         "name_ta": "SE_VA – வல்லின மெய் சேர்க்கை தொடர்பான சந்திப் பிழை"
+        },
+        "correction": {
+         "origin": "rule",
+         "label": {
+          "code": "rule_based",
+          "en": "Rule-based correction",
+          "ta": "விதி அடிப்படையிலான திருத்தம்"
+         },
+         "warning": null,
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "rule_based",
+         "visibility": "shown",
+         "toggle": null,
+         "message": null,
+         "warnings": [],
+         "text_ta": "\"எந்த\" – சுட்டு/வினாச் சொல். அடுத்த சொல் \"புத்தகம்\" வல்லின எழுத்தான 'ப' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'ப்' மிகும். இந்த வாக்கியத்தில் அந்த 'ப்' விடுபட்டுள்ளது; ஒற்றுடன் வரும் வடிவம் \"எந்தப்\".",
+         "steps": [
+          "எந்த + புத்தகம்",
+          "சுட்டு/வினாச் சொல் + வல்லினம் 'ப' → 'ப்' மிகும்",
+          "எந்த + ப் = எந்தப்"
+         ],
+         "rule": {
+          "rule_id": "MZ-VA-003",
+          "title_ta": "சுட்டு, வினா அடிச் சொற்களுக்குப் பின் வல்லினம் மிகும் (அந்த, இந்த, எந்த, அப்படி, இங்கு...)",
+          "title_en": "Doubling after demonstrative and interrogative bases (அந்த, இந்த, எந்த, அப்படி, இங்கு …)",
+          "rule_ta": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+          "summary_en": "After demonstrative/interrogative bases (அ, இ, எ and அந்த, இந்த, எந்த, அப்படி, இப்படி, எப்படி, அங்கு, இங்கு, எங்கு) a following hard consonant doubles.",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-VA-003",
+         "source_reference": "S20 (6.1.1); S21 (6.2.1); S24 (TN Class 8, … 7.5: …); S12; S04 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S21] C0214 புணர்ச்சி – 2, பாடம் 6.2 வல்லினம் மிகா இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214662.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S04] C02113 எழுத்து இலக்கணத்தின் அமைப்பு (lesson summary) — Tamil Virtual Academy (தமிழ் இணையக் கல்விக்கழகம்). URL: https://www.tamilvu.org/courses/degree/c021/c0211/html/c02113e.htm [sources: S20, S21, S24, S12, S04]",
+         "rule_chosen_by": "matched_rule",
+         "scope_note": {
+          "code": "joining_only",
+          "en": "This rule checks only how the two words are joined, not their spelling.",
+          "ta": "இந்த விதி இரு சொற்களும் சேரும் இடத்தை மட்டுமே சரிபார்க்கிறது; சொற்களின் எழுத்துப்பிழையைச் சரிபார்க்கவில்லை."
+         }
+        }
+       },
+       {
+        "error_id": 2,
+        "incorrect_text": "உனக்கு",
+        "corrected_text": "உனக்குப்",
+        "location": {
+         "char_start": 14,
+         "char_end": 20,
+         "word_start": 2,
+         "word_end": 3
+        },
+        "category": {
+         "code": "SE_VA",
+         "name_en": "Vallina Mei Addition",
+         "name_ta": "SE_VA – வல்லின மெய் சேர்க்கை தொடர்பான சந்திப் பிழை"
+        },
+        "correction": {
+         "origin": "rule",
+         "label": {
+          "code": "rule_based",
+          "en": "Rule-based correction",
+          "ta": "விதி அடிப்படையிலான திருத்தம்"
+         },
+         "warning": null,
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "rule_based",
+         "visibility": "shown",
+         "toggle": null,
+         "message": null,
+         "warnings": [],
+         "text_ta": "\"உனக்கு\" – நான்காம் வேற்றுமை உருபு 'கு'. அடுத்த சொல் \"பிடிக்கும்\" வல்லின எழுத்தான 'ப' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'ப்' மிகும். இந்த வாக்கியத்தில் அந்த 'ப்' விடுபட்டுள்ளது; ஒற்றுடன் வரும் வடிவம் \"உனக்குப்\".",
+         "steps": [
+          "உனக்கு + பிடிக்கும்",
+          "நான்காம் வேற்றுமை உருபு 'கு' + வல்லினம் 'ப' → 'ப்' மிகும்",
+          "உனக்கு + ப் = உனக்குப்"
+         ],
+         "rule": {
+          "rule_id": "MZ-VA-002",
+          "title_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படும்போது வல்லினம் மிகும்",
+          "title_en": "Doubling after the dative marker -ku",
+          "rule_ta": "நான்காம் வேற்றுமை உருபு \"கு\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால் இன வல்லின மெய் மிகும்.",
+          "summary_en": "After an overt dative -ku, a following க/ச/த/ப-initial word triggers doubling (பள்ளிக்குச் சென்றான், எனக்குத் தெரியும்).",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-VA-002",
+         "source_reference": "S20 (6.1.5 (ii): …); S24 (TN Class 8, … 7.5); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+         "rule_chosen_by": "matched_rule",
+         "scope_note": {
+          "code": "joining_only",
+          "en": "This rule checks only how the two words are joined, not their spelling.",
+          "ta": "இந்த விதி இரு சொற்களும் சேரும் இடத்தை மட்டுமே சரிபார்க்கிறது; சொற்களின் எழுத்துப்பிழையைச் சரிபார்க்கவில்லை."
+         }
+        }
+       }
+      ],
+      "possible_errors": [],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N5",
+   "text": "மரத்தில் குறங்கு தாவியது",
+   "expected_by_ai_assistant": "குரங்கு",
+   "how": "HTTP backend",
+   "passed": true,
+   "problems": [],
+   "seconds": 62.8,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:48:06Z",
+     "attempt": 1
+    },
+    "sources": {},
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154711-ca5fbec014d2",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0,
+      "classify": 0.0518,
+      "apply_rules": 0.0001,
+      "retrieve": 0.0851,
+      "correct_llm": 41.7967,
+      "merge_validate": 0.0002,
+      "assemble": 0.0001,
+      "total": 41.934
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "மரத்தில் குறங்கு தாவியது",
+      "corrected_text": "மரத்தில் குறங்கு தாவியது",
+      "status": "possible_error",
+      "message": {
+       "ta": "பிழை இருக்கலாம்; ஆனால் நம்பகமான திருத்தம் கிடைக்கவில்லை.",
+       "en": "There may be an error, but no reliable correction was found."
+      },
+      "detected_categories": [
+       {
+        "category": "RWE_M",
+        "detected_by": [
+         "classifier"
+        ],
+        "classifier_probability": 0.882571
+       },
+       {
+        "category": "NWE_SUB",
+        "detected_by": [
+         "classifier"
+        ],
+        "classifier_probability": 0.870625
+       }
+      ],
+      "errors": [],
+      "possible_errors": [
+       {
+        "text": "குறங்கு",
+        "category": "RWE_M",
+        "source": "llm",
+        "reason": "flagged_without_a_change"
+       },
+       {
+        "text": null,
+        "category": "NWE_SUB",
+        "source": "classifier",
+        "probability": 0.870625,
+        "reason": "predicted_but_not_corrected"
+       }
+      ],
+      "uncertainty": {
+       "level": "high",
+       "reasons": [
+        "flagged_error_without_correction"
+       ]
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [
+        "RWE_M",
+        "NWE_SUB"
+       ],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-MY-007",
+        "MZ-MY-003",
+        "MZ-MY-004",
+        "MZ-MY-008",
+        "MZ-SN-005",
+        "MZ-EZ-002",
+        "MZ-SN-006",
+        "MZ-SL-002",
+        "MZ-SL-011",
+        "MZ-WG-008"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "possible_error",
+      "message": {
+       "ta": "பிழை இருக்கலாம்; ஆனால் நம்பகமான திருத்தம் கிடைக்கவில்லை.",
+       "en": "There may be an error, but no reliable correction was found."
+      },
+      "original_text": "மரத்தில் குறங்கு தாவியது",
+      "corrected_text": "மரத்தில் குறங்கு தாவியது",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "மரத்தில் குறங்கு தாவியது",
+      "items": [],
+      "possible_errors": [
+       {
+        "text": "குறங்கு",
+        "category": {
+         "code": "RWE_M",
+         "name_en": "Mayangoli",
+         "name_ta": "RWE_M – மயங்கொலி உண்மைச்சொல் பிழை"
+        },
+        "detected_by": "llm"
+       },
+       {
+        "text": null,
+        "category": {
+         "code": "NWE_SUB",
+         "name_en": "Substitution",
+         "name_ta": "NWE_SUB – எழுத்து மாற்றீட்டால் ஏற்படும் சொல்லல்லாப் பிழை"
+        },
+        "detected_by": "classifier"
+       }
+      ],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N6",
+   "text": "ஆசிரியர் பாடத்தை நன்றாக விலக்கினார்",
+   "expected_by_ai_assistant": "விளக்கினார்",
+   "how": "HTTP backend",
+   "passed": true,
+   "problems": [],
+   "seconds": 47.2,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:48:52Z",
+     "attempt": 1
+    },
+    "sources": {},
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154814-813fc1f9f1b1",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0001,
+      "classify": 0.0498,
+      "apply_rules": 0.0001,
+      "retrieve": 0.0774,
+      "correct_llm": 27.6088,
+      "merge_validate": 0.0001,
+      "assemble": 0.0,
+      "total": 27.7363
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "ஆசிரியர் பாடத்தை நன்றாக விலக்கினார்",
+      "corrected_text": "ஆசிரியர் பாடத்தை நன்றாக விலக்கினார்",
+      "status": "no_error_found",
+      "message": {
+       "ta": "பிழை எதுவும் கண்டறியப்படவில்லை; ஆனால் இது உறுதி அல்ல.",
+       "en": "No error was found. This is not a guarantee that the sentence is correct."
+      },
+      "detected_categories": [],
+      "errors": [],
+      "possible_errors": [],
+      "uncertainty": {
+       "level": "medium",
+       "reasons": []
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-VA-004",
+        "MZ-VD-014",
+        "MZ-VA-006",
+        "MZ-VD-010",
+        "MZ-VA-007",
+        "MZ-VA-002",
+        "MZ-EZ-008",
+        "MZ-VD-003",
+        "MZ-VA-001",
+        "MZ-NW-007"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "no_error_found",
+      "message": {
+       "ta": "பிழை எதுவும் கண்டறியப்படவில்லை; ஆனால் இது உறுதி அல்ல.",
+       "en": "No error was found. This is not a guarantee that the sentence is correct."
+      },
+      "original_text": "ஆசிரியர் பாடத்தை நன்றாக விலக்கினார்",
+      "corrected_text": "ஆசிரியர் பாடத்தை நன்றாக விலக்கினார்",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "ஆசிரியர் பாடத்தை நன்றாக விலக்கினார்",
+      "items": [],
+      "possible_errors": [],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N7",
+   "text": "தோட்டத்தில் பல வண்ணப் பூக்கள் மலர்ந்துள்ளன",
+   "expected_by_ai_assistant": "no change",
+   "how": "HTTP backend",
+   "passed": true,
+   "problems": [],
+   "seconds": 44.2,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:49:39Z",
+     "attempt": 1
+    },
+    "sources": {},
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154901-1a0d5bbf83bc",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0,
+      "classify": 0.0529,
+      "apply_rules": 0.0001,
+      "retrieve": 0.1061,
+      "correct_llm": 29.0379,
+      "merge_validate": 0.0001,
+      "assemble": 0.0001,
+      "total": 29.1972
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "தோட்டத்தில் பல வண்ணப் பூக்கள் மலர்ந்துள்ளன",
+      "corrected_text": "தோட்டத்தில் பல வண்ணப் பூக்கள் மலர்ந்துள்ளன",
+      "status": "no_error_found",
+      "message": {
+       "ta": "பிழை எதுவும் கண்டறியப்படவில்லை; ஆனால் இது உறுதி அல்ல.",
+       "en": "No error was found. This is not a guarantee that the sentence is correct."
+      },
+      "detected_categories": [],
+      "errors": [],
+      "possible_errors": [],
+      "uncertainty": {
+       "level": "medium",
+       "reasons": []
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-VA-010",
+        "MZ-SN-004",
+        "MZ-SN-002",
+        "MZ-WG-008",
+        "MZ-SL-004",
+        "MZ-MY-003",
+        "MZ-VA-012",
+        "MZ-SN-005",
+        "MZ-SN-006",
+        "MZ-SN-003"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "no_error_found",
+      "message": {
+       "ta": "பிழை எதுவும் கண்டறியப்படவில்லை; ஆனால் இது உறுதி அல்ல.",
+       "en": "No error was found. This is not a guarantee that the sentence is correct."
+      },
+      "original_text": "தோட்டத்தில் பல வண்ணப் பூக்கள் மலர்ந்துள்ளன",
+      "corrected_text": "தோட்டத்தில் பல வண்ணப் பூக்கள் மலர்ந்துள்ளன",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "தோட்டத்தில் பல வண்ணப் பூக்கள் மலர்ந்துள்ளன",
+      "items": [],
+      "possible_errors": [],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N8",
+   "text": "மாணவிகள் நேற்று நாடகம் நடித்தான்",
+   "expected_by_ai_assistant": "நடித்தனர்",
+   "how": "at the same time",
+   "passed": true,
+   "problems": [],
+   "seconds": 140.2,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:52:00Z",
+     "attempt": 1
+    },
+    "sources": {
+     "1": {
+      "cited": "S02 (List of Abbreviations; §5.3.5 pp. 86–88: 247 letters, Algorithm 6; Table 5.5: SUB 2,944,597); S16",
+      "sources": [
+       {
+        "id": "S02",
+        "text": "A Neuro-Symbolic Approach to Address Sandhi and Context-Sensitive Errors in Tamil: Evaluating Deep Learning Models for a Highly Inflectional Language (PhD thesis) — Yazhmozhi V M (supervisors: A. Waller, J. Visser), University of Dundee, 2026.",
+        "links": [
+         "https://discovery.dundee.ac.uk/ws/portalfiles/portal/161358770/A_Neuro-Symbolic_Approach_to_Address_Sandhi_and_Context-Sensitive_Errors_in_Tamil_PhD_Thesis.pdf"
+        ]
+       },
+       {
+        "id": "S16",
+        "text": "Algorithms for certain classes of Tamil Spelling correction — M. Annamalai and T. Shrinivasan, arXiv:1909.10063 (2019).",
+        "links": [
+         "https://arxiv.org/pdf/1909.10063"
+        ]
+       }
+      ]
+     }
+    },
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154947-964a8f964da6",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0001,
+      "classify": 0.0521,
+      "apply_rules": 0.0001,
+      "retrieve": 0.0744,
+      "correct_llm": 46.9111,
+      "merge_validate": 0.0002,
+      "explain": 0.0001,
+      "assemble": 0.0002,
+      "total": 47.0383
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "மாணவிகள் நேற்று நாடகம் நடித்தான்",
+      "corrected_text": "மாணவிகள் நேற்று நாடகம் நடித்தார்",
+      "status": "partly_corrected",
+      "message": {
+       "ta": "சில பிழைகள் திருத்தப்பட்டன; வேறு பிழைகளும் இருக்கலாம், அவற்றுக்கு நம்பகமான திருத்தம் கிடைக்கவில்லை.",
+       "en": "Some errors were corrected. There may be others for which no reliable correction was found."
+      },
+      "detected_categories": [
+       {
+        "category": "NWE_SUB",
+        "detected_by": [
+         "llm"
+        ],
+        "classifier_probability": 0.40852
+       },
+       {
+        "category": "RWE_KN",
+        "detected_by": [
+         "classifier"
+        ],
+        "classifier_probability": 0.619722
+       }
+      ],
+      "errors": [
+       {
+        "error_id": 1,
+        "error_category": "NWE_SUB",
+        "incorrect_text": "நடித்தான்",
+        "corrected_text": "நடித்தார்",
+        "error_location": {
+         "char_start": 23,
+         "char_end": 32,
+         "word_start": 3,
+         "word_end": 4
+        },
+        "source": "llm",
+        "correction_status": "llm_suggestion_unverified",
+        "explanation_tamil": "பரிந்துரைக்கப்பட்ட \"நடித்தார்\" என்ற வடிவத்துடன் ஒப்பிட்டால், \"நடித்தான்\" என்பதில் 'ர்' வர வேண்டிய இடத்தில் 'ன்' வந்துள்ளது. இது மொழி மாதிரியின் பரிந்துரை; சரிபார்க்கவும்.",
+        "explanation_status": "letter_template",
+        "applicable_rule": {
+         "rule_id": "MZ-TX-008",
+         "title_ta": "NWE_SUB – எழுத்து மாற்றீட்டால் ஏற்படும் சொல்லல்லாப் பிழை",
+         "title_en": "NWE_SUB – Non-Word Error (Substitution)",
+         "rule_ta": "ஒரு சொல்லின் ஒரு எழுத்துக்குப் பதில் வேறொரு எழுத்து (பெரும்பாலும் விசைப்பலகையில் அருகிலுள்ள அல்லது ஒலியில் ஒத்த எழுத்து) எழுதப்பட்டு, அகராதியில் இல்லாத சொல் உருவாவது NWE_SUB ஆகும்.",
+         "summary_en": "One character is replaced by another (keyboard or phonetic neighbour), producing an invalid word. Mayangoli substitutions that yield non-words belong here, not to RWE_M.",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "உள்ள வடிவம்: நடித்தான்",
+         "'ன்' → 'ர்'",
+         "பரிந்துரைத்த வடிவம்: நடித்தார்"
+        ],
+        "rule_id": "MZ-TX-008",
+        "source_reference": "S02 (List of Abbreviations; §5.3.5 pp. 86–88: 247 letters, Algorithm 6; Table 5.5: SUB 2,944,597); S16 - [S02] A Neuro-Symbolic Approach to Address Sandhi and Context-Sensitive Errors in Tamil: Evaluating Deep Learning Models for a Highly Inflectional Language (PhD thesis) — Yazhmozhi V M (supervisors: A. Waller, J. Visser), University of Dundee, 2026. URL: https://discovery.dundee.ac.uk/ws/portalfiles/portal/161358770/A_Neuro-Symbolic_Approach_to_Address_Sandhi_and_Context-Sensitive_Errors_in_Tamil_PhD_Thesis.pdf - [S16] Algorithms for certain classes of Tamil Spelling correction — M. Annamalai and T. Shrinivasan, arXiv:1909.10063 (2019). URL: https://arxiv.org/pdf/1909.10063 [sources: S02, S16]",
+        "rule_also_retrieved": false
+       }
+      ],
+      "possible_errors": [
+       {
+        "text": null,
+        "category": "RWE_KN",
+        "source": "classifier",
+        "probability": 0.619722,
+        "reason": "predicted_but_not_corrected"
+       }
+      ],
+      "uncertainty": {
+       "level": "high",
+       "reasons": [
+        "flagged_error_without_correction",
+        "llm_correction_not_verified"
+       ]
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "explain",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [
+        "RWE_KN"
+       ],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-KN-006",
+        "MZ-KN-001",
+        "MZ-MY-008",
+        "MZ-WG-013",
+        "MZ-SL-012",
+        "MZ-SL-004",
+        "MZ-SL-008",
+        "MZ-WG-014",
+        "MZ-SL-009",
+        "MZ-SL-006"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "partly_corrected",
+      "message": {
+       "ta": "சில பிழைகள் திருத்தப்பட்டன; வேறு பிழைகளும் இருக்கலாம், அவற்றுக்கு நம்பகமான திருத்தம் கிடைக்கவில்லை.",
+       "en": "Some errors were corrected. There may be others for which no reliable correction was found."
+      },
+      "original_text": "மாணவிகள் நேற்று நாடகம் நடித்தான்",
+      "corrected_text": "மாணவிகள் நேற்று நாடகம் நடித்தார்",
+      "corrected_text_contains_ai_suggestions": true,
+      "corrected_text_rules_only": "மாணவிகள் நேற்று நாடகம் நடித்தான்",
+      "items": [
+       {
+        "error_id": 1,
+        "incorrect_text": "நடித்தான்",
+        "corrected_text": "நடித்தார்",
+        "location": {
+         "char_start": 23,
+         "char_end": 32,
+         "word_start": 3,
+         "word_end": 4
+        },
+        "category": {
+         "code": "NWE_SUB",
+         "name_en": "Substitution",
+         "name_ta": "NWE_SUB – எழுத்து மாற்றீட்டால் ஏற்படும் சொல்லல்லாப் பிழை"
+        },
+        "correction": {
+         "origin": "ai",
+         "label": {
+          "code": "ai_generated",
+          "en": "AI suggestion",
+          "ta": "AI பரிந்துரை"
+         },
+         "warning": {
+          "code": "ai_suggestion",
+          "en": "AI-generated suggestion. Not independently verified.",
+          "ta": "செயற்கை நுண்ணறிவு (AI) உருவாக்கிய பரிந்துரை. இது தனியாகச் சரிபார்க்கப்படவில்லை."
+         },
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "letter_template",
+         "visibility": "collapsed",
+         "toggle": {
+          "code": "view_template_explanation",
+          "en": "View explanation of this AI suggestion",
+          "ta": "இந்த AI பரிந்துரைக்கான விளக்கத்தைப் பார்க்க"
+         },
+         "message": null,
+         "warnings": [
+          {
+           "code": "template_explanation",
+           "en": "This text describes the letter that was changed. Whether the suggested word is right has not been checked.",
+           "ta": "மாற்றப்பட்ட எழுத்தை மட்டுமே இந்த விளக்கம் காட்டுகிறது. பரிந்துரைத்த சொல் சரியானதா என்பது சரிபார்க்கப்படவில்லை."
+          }
+         ],
+         "text_ta": "பரிந்துரைக்கப்பட்ட \"நடித்தார்\" என்ற வடிவத்துடன் ஒப்பிட்டால், \"நடித்தான்\" என்பதில் 'ர்' வர வேண்டிய இடத்தில் 'ன்' வந்துள்ளது. இது மொழி மாதிரியின் பரிந்துரை; சரிபார்க்கவும்.",
+         "steps": [
+          "உள்ள வடிவம்: நடித்தான்",
+          "'ன்' → 'ர்'",
+          "பரிந்துரைத்த வடிவம்: நடித்தார்"
+         ],
+         "rule": {
+          "rule_id": "MZ-TX-008",
+          "title_ta": "NWE_SUB – எழுத்து மாற்றீட்டால் ஏற்படும் சொல்லல்லாப் பிழை",
+          "title_en": "NWE_SUB – Non-Word Error (Substitution)",
+          "rule_ta": "ஒரு சொல்லின் ஒரு எழுத்துக்குப் பதில் வேறொரு எழுத்து (பெரும்பாலும் விசைப்பலகையில் அருகிலுள்ள அல்லது ஒலியில் ஒத்த எழுத்து) எழுதப்பட்டு, அகராதியில் இல்லாத சொல் உருவாவது NWE_SUB ஆகும்.",
+          "summary_en": "One character is replaced by another (keyboard or phonetic neighbour), producing an invalid word. Mayangoli substitutions that yield non-words belong here, not to RWE_M.",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-TX-008",
+         "source_reference": "S02 (List of Abbreviations; §5.3.5 pp. 86–88: 247 letters, Algorithm 6; Table 5.5: SUB 2,944,597); S16 - [S02] A Neuro-Symbolic Approach to Address Sandhi and Context-Sensitive Errors in Tamil: Evaluating Deep Learning Models for a Highly Inflectional Language (PhD thesis) — Yazhmozhi V M (supervisors: A. Waller, J. Visser), University of Dundee, 2026. URL: https://discovery.dundee.ac.uk/ws/portalfiles/portal/161358770/A_Neuro-Symbolic_Approach_to_Address_Sandhi_and_Context-Sensitive_Errors_in_Tamil_PhD_Thesis.pdf - [S16] Algorithms for certain classes of Tamil Spelling correction — M. Annamalai and T. Shrinivasan, arXiv:1909.10063 (2019). URL: https://arxiv.org/pdf/1909.10063 [sources: S02, S16]",
+         "rule_chosen_by": "letter_change",
+         "scope_note": null
+        }
+       }
+      ],
+      "possible_errors": [
+       {
+        "text": null,
+        "category": {
+         "code": "RWE_KN",
+         "name_en": "Kuril Nedil",
+         "name_ta": "RWE_KN – குறில்–நெடில் உண்மைச்சொல் பிழை"
+        },
+        "detected_by": "classifier"
+       }
+      ],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N9",
+   "text": "அதற்க்கு நான் பொறுப்பல்ல",
+   "expected_by_ai_assistant": "அதற்கு",
+   "how": "at the same time",
+   "passed": true,
+   "problems": [],
+   "seconds": 140.3,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:50:33Z",
+     "attempt": 1
+    },
+    "sources": {
+     "1": {
+      "cited": "S12 (Class 9, … 3.4, exercise 3: … = …); S02 (pp. 86–88: extra letter = NWE_INS)",
+      "sources": [
+       {
+        "id": "S12",
+        "text": "Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4",
+         "https://tnschools.gov.in/scert?lang=en"
+        ]
+       },
+       {
+        "id": "S02",
+        "text": "A Neuro-Symbolic Approach to Address Sandhi and Context-Sensitive Errors in Tamil: Evaluating Deep Learning Models for a Highly Inflectional Language (PhD thesis) — Yazhmozhi V M (supervisors: A. Waller, J. Visser), University of Dundee, 2026.",
+        "links": [
+         "https://discovery.dundee.ac.uk/ws/portalfiles/portal/161358770/A_Neuro-Symbolic_Approach_to_Address_Sandhi_and_Context-Sensitive_Errors_in_Tamil_PhD_Thesis.pdf"
+        ]
+       }
+      ]
+     }
+    },
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154947-b50ebfefbe97",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0001,
+      "classify": 0.05,
+      "apply_rules": 0.0,
+      "reclassify": 0.0437,
+      "retrieve": 0.0731,
+      "correct_llm": 39.2555,
+      "merge_validate": 0.0002,
+      "explain": 0.0,
+      "assemble": 0.0006,
+      "total": 39.4232
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "அதற்க்கு நான் பொறுப்பல்ல",
+      "corrected_text": "அதற்கு நான் பொறுப்பல்ல",
+      "status": "partly_corrected",
+      "message": {
+       "ta": "சில பிழைகள் திருத்தப்பட்டன; வேறு பிழைகளும் இருக்கலாம், அவற்றுக்கு நம்பகமான திருத்தம் கிடைக்கவில்லை.",
+       "en": "Some errors were corrected. There may be others for which no reliable correction was found."
+      },
+      "detected_categories": [
+       {
+        "category": "NWE_INS",
+        "detected_by": [
+         "classifier",
+         "rule"
+        ],
+        "classifier_probability": 0.733486
+       },
+       {
+        "category": "RWE_M",
+        "detected_by": [
+         "classifier"
+        ],
+        "classifier_probability": 0.719176
+       },
+       {
+        "category": "SE_VA",
+        "detected_by": [
+         "classifier"
+        ],
+        "classifier_probability": 0.999933
+       }
+      ],
+      "errors": [
+       {
+        "error_id": 1,
+        "error_category": "NWE_INS",
+        "incorrect_text": "அதற்க்கு",
+        "corrected_text": "அதற்கு",
+        "error_location": {
+         "char_start": 0,
+         "char_end": 8,
+         "word_start": 0,
+         "word_end": 1
+        },
+        "source": "rule",
+        "correction_status": "rule_based",
+        "explanation_tamil": "\"அதற்க்கு\" என்ற வடிவம் தவறு. விதி: வல்லின மெய்யை அடுத்து வல்லின ஒற்று இரட்டிக்காது. எனவே \"அதற்கு\" என்பதே சரியான வடிவம்.",
+        "explanation_status": "rule_template",
+        "applicable_rule": {
+         "rule_id": "MZ-VD-012",
+         "title_ta": "[தலைப்பு / title withheld, MZ-VD-012]",
+         "title_en": "No extra hard consonant after a hard-consonant cluster inside a word (ataṟku, not atarkku)",
+         "rule_ta": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+         "summary_en": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "உள்ள வடிவம்: அதற்க்கு",
+         "விதி: வல்லின மெய்யை அடுத்து வல்லின ஒற்று இரட்டிக்காது",
+         "திருத்திய வடிவம்: அதற்கு"
+        ],
+        "rule_id": "MZ-VD-012",
+        "source_reference": "S12 (Class 9, … 3.4, exercise 3: … = …); S02 (pp. 86–88: extra letter = NWE_INS) - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S02] A Neuro-Symbolic Approach to Address Sandhi and Context-Sensitive Errors in Tamil: Evaluating Deep Learning Models for a Highly Inflectional Language (PhD thesis) — Yazhmozhi V M (supervisors: A. Waller, J. Visser), University of Dundee, 2026. URL: https://discovery.dundee.ac.uk/ws/portalfiles/portal/161358770/A_Neuro-Symbolic_Approach_to_Address_Sandhi_and_Context-Sensitive_Errors_in_Tamil_PhD_Thesis.pdf [sources: S12, S02]",
+        "rule_also_retrieved": true
+       }
+      ],
+      "possible_errors": [
+       {
+        "text": null,
+        "category": "SE_VA",
+        "source": "classifier",
+        "probability": 0.988532,
+        "reason": "predicted_but_not_corrected"
+       },
+       {
+        "text": null,
+        "category": "NWE_INS",
+        "source": "classifier",
+        "probability": 0.867395,
+        "reason": "predicted_but_not_corrected"
+       }
+      ],
+      "uncertainty": {
+       "level": "high",
+       "reasons": [
+        "flagged_error_without_correction",
+        "llm_change_rejected"
+       ]
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "reclassify",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "explain",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [
+        "SE_VA",
+        "NWE_INS"
+       ],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-VD-012",
+        "MZ-VA-008",
+        "MZ-VA-009",
+        "MZ-VA-002",
+        "MZ-SN-002",
+        "MZ-EZ-008",
+        "MZ-VD-002",
+        "MZ-VD-006",
+        "MZ-VD-004",
+        "MZ-VD-003"
+       ],
+       "rejected_llm_changes": [
+        {
+         "incorrect_text": "அதற்கு",
+         "corrected_text": "அதற்க்கு",
+         "reason": "conflicts_with_rule"
+        }
+       ]
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "partly_corrected",
+      "message": {
+       "ta": "சில பிழைகள் திருத்தப்பட்டன; வேறு பிழைகளும் இருக்கலாம், அவற்றுக்கு நம்பகமான திருத்தம் கிடைக்கவில்லை.",
+       "en": "Some errors were corrected. There may be others for which no reliable correction was found."
+      },
+      "original_text": "அதற்க்கு நான் பொறுப்பல்ல",
+      "corrected_text": "அதற்கு நான் பொறுப்பல்ல",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "அதற்கு நான் பொறுப்பல்ல",
+      "items": [
+       {
+        "error_id": 1,
+        "incorrect_text": "அதற்க்கு",
+        "corrected_text": "அதற்கு",
+        "location": {
+         "char_start": 0,
+         "char_end": 8,
+         "word_start": 0,
+         "word_end": 1
+        },
+        "category": {
+         "code": "NWE_INS",
+         "name_en": "Insertion",
+         "name_ta": "NWE_INS – எழுத்துச் சேர்க்கையால் ஏற்படும் சொல்லல்லாப் பிழை"
+        },
+        "correction": {
+         "origin": "rule",
+         "label": {
+          "code": "rule_based",
+          "en": "Rule-based correction",
+          "ta": "விதி அடிப்படையிலான திருத்தம்"
+         },
+         "warning": null,
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "rule_based",
+         "visibility": "shown",
+         "toggle": null,
+         "message": null,
+         "warnings": [],
+         "text_ta": "\"அதற்க்கு\" என்ற வடிவம் தவறு. விதி: வல்லின மெய்யை அடுத்து வல்லின ஒற்று இரட்டிக்காது. எனவே \"அதற்கு\" என்பதே சரியான வடிவம்.",
+         "steps": [
+          "உள்ள வடிவம்: அதற்க்கு",
+          "விதி: வல்லின மெய்யை அடுத்து வல்லின ஒற்று இரட்டிக்காது",
+          "திருத்திய வடிவம்: அதற்கு"
+         ],
+         "rule": {
+          "rule_id": "MZ-VD-012",
+          "title_ta": "[தலைப்பு / title withheld, MZ-VD-012]",
+          "title_en": "No extra hard consonant after a hard-consonant cluster inside a word (ataṟku, not atarkku)",
+          "rule_ta": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+          "summary_en": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-VD-012",
+         "source_reference": "S12 (Class 9, … 3.4, exercise 3: … = …); S02 (pp. 86–88: extra letter = NWE_INS) - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S02] A Neuro-Symbolic Approach to Address Sandhi and Context-Sensitive Errors in Tamil: Evaluating Deep Learning Models for a Highly Inflectional Language (PhD thesis) — Yazhmozhi V M (supervisors: A. Waller, J. Visser), University of Dundee, 2026. URL: https://discovery.dundee.ac.uk/ws/portalfiles/portal/161358770/A_Neuro-Symbolic_Approach_to_Address_Sandhi_and_Context-Sensitive_Errors_in_Tamil_PhD_Thesis.pdf [sources: S12, S02]",
+         "rule_chosen_by": "matched_rule",
+         "scope_note": null
+        }
+       }
+      ],
+      "possible_errors": [
+       {
+        "text": null,
+        "category": {
+         "code": "SE_VA",
+         "name_en": "Vallina Mei Addition",
+         "name_ta": "SE_VA – வல்லின மெய் சேர்க்கை தொடர்பான சந்திப் பிழை"
+        },
+        "detected_by": "classifier"
+       },
+       {
+        "text": null,
+        "category": {
+         "code": "NWE_INS",
+         "name_en": "Insertion",
+         "name_ta": "NWE_INS – எழுத்துச் சேர்க்கையால் ஏற்படும் சொல்லல்லாப் பிழை"
+        },
+        "detected_by": "classifier"
+       }
+      ],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  },
+  {
+   "id": "N10",
+   "text": "இந்த செய்தியை கேட்டதும் அவன் அளுதான்",
+   "expected_by_ai_assistant": "இந்தச், செய்தியைக், அழுதான்",
+   "how": "at the same time",
+   "passed": true,
+   "problems": [],
+   "seconds": 140.4,
+   "attempt": 1,
+   "result": {
+    "schema": "mozhi.app/1",
+    "app_version": "10.0.0",
+    "mode": "full_ai",
+    "live": true,
+    "simulated": false,
+    "label": {
+     "code": "full_ai",
+     "en": "Live · Full AI pipeline on Kaggle",
+     "ta": "நேரடி · Kaggle-இல் முழு AI செயல்முறை"
+    },
+    "provenance": {
+     "worker": "15ec8e13fa",
+     "hardware": "Kaggle, Tesla T4",
+     "finished": "2026-12-13T15:51:07Z",
+     "attempt": 1
+    },
+    "sources": {
+     "1": {
+      "cited": "S20 (6.1.1); S21 (6.2.1); S24 (TN Class 8, … 7.5: …); S12; S04",
+      "sources": [
+       {
+        "id": "S20",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm"
+        ]
+       },
+       {
+        "id": "S21",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.2 வல்லினம் மிகா இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214662.htm"
+        ]
+       },
+       {
+        "id": "S24",
+        "text": "Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6"
+        ]
+       },
+       {
+        "id": "S12",
+        "text": "Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4",
+         "https://tnschools.gov.in/scert?lang=en"
+        ]
+       },
+       {
+        "id": "S04",
+        "text": "C02113 எழுத்து இலக்கணத்தின் அமைப்பு (lesson summary) — Tamil Virtual Academy (தமிழ் இணையக் கல்விக்கழகம்).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0211/html/c02113e.htm"
+        ]
+       }
+      ]
+     },
+     "2": {
+      "cited": "S20 (6.1.5 (i): …); S24 (TN Class 8, … 7.5: …); S12; S07",
+      "sources": [
+       {
+        "id": "S20",
+        "text": "C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021).",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm"
+        ]
+       },
+       {
+        "id": "S24",
+        "text": "Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6"
+        ]
+       },
+       {
+        "id": "S12",
+        "text": "Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu.",
+        "links": [
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5",
+         "https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4",
+         "https://tnschools.gov.in/scert?lang=en"
+        ]
+       },
+       {
+        "id": "S07",
+        "text": "A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy.",
+        "links": [
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm",
+         "https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm"
+        ]
+       }
+      ]
+     }
+    },
+    "response": {
+     "schema": "mozhi.response/1",
+     "request_id": "20261213T154947-14fa01d8b510",
+     "status": "ok",
+     "unavailable_components": [],
+     "warnings": [],
+     "timings_s": {
+      "validate_input": 0.0001,
+      "classify": 0.0607,
+      "apply_rules": 0.0001,
+      "reclassify": 0.0557,
+      "retrieve": 0.0754,
+      "correct_llm": 28.4506,
+      "merge_validate": 0.0001,
+      "explain": 0.0001,
+      "assemble": 0.0011,
+      "total": 28.6439
+     },
+     "versions": {
+      "graph": "9.0.1",
+      "pipeline": "8.2.0",
+      "llm_config": "6d951b3ca5576402"
+     },
+     "result": {
+      "schema": "mozhi.output/3",
+      "original_text": "இந்த செய்தியை கேட்டதும் அவன் அளுதான்",
+      "corrected_text": "இந்தச் செய்தியைக் கேட்டதும் அவன் அளுதான்",
+      "status": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "detected_categories": [
+       {
+        "category": "SE_VA",
+        "detected_by": [
+         "rule"
+        ],
+        "classifier_probability": 0.956637
+       }
+      ],
+      "errors": [
+       {
+        "error_id": 1,
+        "error_category": "SE_VA",
+        "incorrect_text": "இந்த",
+        "corrected_text": "இந்தச்",
+        "error_location": {
+         "char_start": 0,
+         "char_end": 4,
+         "word_start": 0,
+         "word_end": 1
+        },
+        "source": "rule",
+        "correction_status": "rule_based",
+        "explanation_tamil": "\"இந்த\" – சுட்டு/வினாச் சொல். அடுத்த சொல் \"செய்தியைக்\" வல்லின எழுத்தான 'ச' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'ச்' மிகும். இந்த வாக்கியத்தில் அந்த 'ச்' விடுபட்டுள்ளது; சரியான வடிவம் \"இந்தச் செய்தியைக்\".",
+        "explanation_status": "rule_template",
+        "applicable_rule": {
+         "rule_id": "MZ-VA-003",
+         "title_ta": "சுட்டு, வினா அடிச் சொற்களுக்குப் பின் வல்லினம் மிகும் (அந்த, இந்த, எந்த, அப்படி, இங்கு...)",
+         "title_en": "Doubling after demonstrative and interrogative bases (அந்த, இந்த, எந்த, அப்படி, இங்கு …)",
+         "rule_ta": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+         "summary_en": "After demonstrative/interrogative bases (அ, இ, எ and அந்த, இந்த, எந்த, அப்படி, இப்படி, எப்படி, அங்கு, இங்கு, எங்கு) a following hard consonant doubles.",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "இந்த + செய்தியைக்",
+         "சுட்டு/வினாச் சொல் + வல்லினம் 'ச' → 'ச்' மிகும்",
+         "இந்த + ச் + செய்தியைக் = இந்தச் செய்தியைக்"
+        ],
+        "rule_id": "MZ-VA-003",
+        "source_reference": "S20 (6.1.1); S21 (6.2.1); S24 (TN Class 8, … 7.5: …); S12; S04 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S21] C0214 புணர்ச்சி – 2, பாடம் 6.2 வல்லினம் மிகா இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214662.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S04] C02113 எழுத்து இலக்கணத்தின் அமைப்பு (lesson summary) — Tamil Virtual Academy (தமிழ் இணையக் கல்விக்கழகம்). URL: https://www.tamilvu.org/courses/degree/c021/c0211/html/c02113e.htm [sources: S20, S21, S24, S12, S04]",
+        "rule_also_retrieved": true
+       },
+       {
+        "error_id": 2,
+        "error_category": "SE_VA",
+        "incorrect_text": "செய்தியை",
+        "corrected_text": "செய்தியைக்",
+        "error_location": {
+         "char_start": 5,
+         "char_end": 13,
+         "word_start": 1,
+         "word_end": 2
+        },
+        "source": "rule",
+        "correction_status": "rule_based",
+        "explanation_tamil": "\"செய்தியை\" – இரண்டாம் வேற்றுமை உருபு 'ஐ'. அடுத்த சொல் \"கேட்டதும்\" வல்லின எழுத்தான 'க' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'க்' மிகும். இந்த வாக்கியத்தில் அந்த 'க்' விடுபட்டுள்ளது; சரியான வடிவம் \"செய்தியைக் கேட்டதும்\".",
+        "explanation_status": "rule_template",
+        "applicable_rule": {
+         "rule_id": "MZ-VA-001",
+         "title_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படும்போது வல்லினம் மிகும்",
+         "title_en": "Doubling after the accusative marker -ai",
+         "rule_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால், இன வல்லின மெய் மிகும்.",
+         "summary_en": "After an overt accusative -ai, a following க/ச/த/ப-initial word triggers doubling (பாடத்தைப் படித்தான்).",
+         "kb_version": "1.2",
+         "expert_review_status": "not_reviewed_by_tamil_expert"
+        },
+        "rule_application_steps": [
+         "செய்தியை + கேட்டதும்",
+         "இரண்டாம் வேற்றுமை உருபு 'ஐ' + வல்லினம் 'க' → 'க்' மிகும்",
+         "செய்தியை + க் + கேட்டதும் = செய்தியைக் கேட்டதும்"
+        ],
+        "rule_id": "MZ-VA-001",
+        "source_reference": "S20 (6.1.5 (i): …); S24 (TN Class 8, … 7.5: …); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+        "rule_also_retrieved": false
+       }
+      ],
+      "possible_errors": [],
+      "uncertainty": {
+       "level": "low",
+       "reasons": []
+      },
+      "validation": "not_validated_by_a_tamil_expert",
+      "trace": {
+       "version": "8.2.0",
+       "nodes": [
+        "normalize",
+        "classify",
+        "apply_rules",
+        "reclassify",
+        "retrieve",
+        "correct_llm",
+        "merge",
+        "explain",
+        "assemble"
+       ],
+       "corrector": "qwen3_8b_stage_a",
+       "r": 5,
+       "classifier": true,
+       "rag": true,
+       "labels_after_rules": [],
+       "llm_config": "6d951b3ca5576402",
+       "model": "qwen3_8b",
+       "retrieved_rules": [
+        "MZ-VD-002",
+        "MZ-VA-004",
+        "MZ-VD-013",
+        "MZ-VA-003",
+        "MZ-VA-007",
+        "MZ-VD-006",
+        "MZ-VD-001",
+        "MZ-VA-005",
+        "MZ-VD-010",
+        "MZ-EZ-008"
+       ],
+       "rejected_llm_changes": []
+      }
+     },
+     "display": {
+      "schema": "mozhi.display/1",
+      "outcome": "corrected",
+      "message": {
+       "ta": "திருத்தம் கீழே உள்ளது. இது தானியங்கித் திருத்தம்; சரிபார்த்துப் பயன்படுத்தவும்.",
+       "en": "A correction is shown below. It was made automatically; please check it."
+      },
+      "original_text": "இந்த செய்தியை கேட்டதும் அவன் அளுதான்",
+      "corrected_text": "இந்தச் செய்தியைக் கேட்டதும் அவன் அளுதான்",
+      "corrected_text_contains_ai_suggestions": false,
+      "corrected_text_rules_only": "இந்தச் செய்தியைக் கேட்டதும் அவன் அளுதான்",
+      "items": [
+       {
+        "error_id": 1,
+        "incorrect_text": "இந்த",
+        "corrected_text": "இந்தச்",
+        "location": {
+         "char_start": 0,
+         "char_end": 4,
+         "word_start": 0,
+         "word_end": 1
+        },
+        "category": {
+         "code": "SE_VA",
+         "name_en": "Vallina Mei Addition",
+         "name_ta": "SE_VA – வல்லின மெய் சேர்க்கை தொடர்பான சந்திப் பிழை"
+        },
+        "correction": {
+         "origin": "rule",
+         "label": {
+          "code": "rule_based",
+          "en": "Rule-based correction",
+          "ta": "விதி அடிப்படையிலான திருத்தம்"
+         },
+         "warning": null,
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "rule_based",
+         "visibility": "shown",
+         "toggle": null,
+         "message": null,
+         "warnings": [],
+         "text_ta": "\"இந்த\" – சுட்டு/வினாச் சொல். அடுத்த சொல் \"செய்தியைக்\" வல்லின எழுத்தான 'ச' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'ச்' மிகும். இந்த வாக்கியத்தில் அந்த 'ச்' விடுபட்டுள்ளது; ஒற்றுடன் வரும் வடிவம் \"இந்தச்\".",
+         "steps": [
+          "இந்த + செய்தியைக்",
+          "சுட்டு/வினாச் சொல் + வல்லினம் 'ச' → 'ச்' மிகும்",
+          "இந்த + ச் = இந்தச்"
+         ],
+         "rule": {
+          "rule_id": "MZ-VA-003",
+          "title_ta": "சுட்டு, வினா அடிச் சொற்களுக்குப் பின் வல்லினம் மிகும் (அந்த, இந்த, எந்த, அப்படி, இங்கு...)",
+          "title_en": "Doubling after demonstrative and interrogative bases (அந்த, இந்த, எந்த, அப்படி, இங்கு …)",
+          "rule_ta": "[Withheld in the public edition: contains phrases from a cited source, permission not yet obtained.]",
+          "summary_en": "After demonstrative/interrogative bases (அ, இ, எ and அந்த, இந்த, எந்த, அப்படி, இப்படி, எப்படி, அங்கு, இங்கு, எங்கு) a following hard consonant doubles.",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-VA-003",
+         "source_reference": "S20 (6.1.1); S21 (6.2.1); S24 (TN Class 8, … 7.5: …); S12; S04 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S21] C0214 புணர்ச்சி – 2, பாடம் 6.2 வல்லினம் மிகா இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214662.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S04] C02113 எழுத்து இலக்கணத்தின் அமைப்பு (lesson summary) — Tamil Virtual Academy (தமிழ் இணையக் கல்விக்கழகம்). URL: https://www.tamilvu.org/courses/degree/c021/c0211/html/c02113e.htm [sources: S20, S21, S24, S12, S04]",
+         "rule_chosen_by": "matched_rule",
+         "scope_note": {
+          "code": "joining_only",
+          "en": "This rule checks only how the two words are joined, not their spelling.",
+          "ta": "இந்த விதி இரு சொற்களும் சேரும் இடத்தை மட்டுமே சரிபார்க்கிறது; சொற்களின் எழுத்துப்பிழையைச் சரிபார்க்கவில்லை."
+         }
+        }
+       },
+       {
+        "error_id": 2,
+        "incorrect_text": "செய்தியை",
+        "corrected_text": "செய்தியைக்",
+        "location": {
+         "char_start": 5,
+         "char_end": 13,
+         "word_start": 1,
+         "word_end": 2
+        },
+        "category": {
+         "code": "SE_VA",
+         "name_en": "Vallina Mei Addition",
+         "name_ta": "SE_VA – வல்லின மெய் சேர்க்கை தொடர்பான சந்திப் பிழை"
+        },
+        "correction": {
+         "origin": "rule",
+         "label": {
+          "code": "rule_based",
+          "en": "Rule-based correction",
+          "ta": "விதி அடிப்படையிலான திருத்தம்"
+         },
+         "warning": null,
+         "independently_verified": false
+        },
+        "explanation": {
+         "kind": "rule_based",
+         "visibility": "shown",
+         "toggle": null,
+         "message": null,
+         "warnings": [],
+         "text_ta": "\"செய்தியை\" – இரண்டாம் வேற்றுமை உருபு 'ஐ'. அடுத்த சொல் \"கேட்டதும்\" வல்லின எழுத்தான 'க' வரிசையில் தொடங்குகிறது. எனவே இடையில் 'க்' மிகும். இந்த வாக்கியத்தில் அந்த 'க்' விடுபட்டுள்ளது; ஒற்றுடன் வரும் வடிவம் \"செய்தியைக்\".",
+         "steps": [
+          "செய்தியை + கேட்டதும்",
+          "இரண்டாம் வேற்றுமை உருபு 'ஐ' + வல்லினம் 'க' → 'க்' மிகும்",
+          "செய்தியை + க் = செய்தியைக்"
+         ],
+         "rule": {
+          "rule_id": "MZ-VA-001",
+          "title_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படும்போது வல்லினம் மிகும்",
+          "title_en": "Doubling after the accusative marker -ai",
+          "rule_ta": "இரண்டாம் வேற்றுமை உருபு \"ஐ\" வெளிப்படையாக வந்து, அடுத்த சொல் க, ச, த, ப வரிசையில் தொடங்கினால், இன வல்லின மெய் மிகும்.",
+          "summary_en": "After an overt accusative -ai, a following க/ச/த/ப-initial word triggers doubling (பாடத்தைப் படித்தான்).",
+          "kb_version": "1.2",
+          "expert_review_status": "not_reviewed_by_tamil_expert"
+         },
+         "rule_id": "MZ-VA-001",
+         "source_reference": "S20 (6.1.5 (i): …); S24 (TN Class 8, … 7.5: …); S12; S07 - [S20] C0214 புணர்ச்சி – 2, பாடம் 6.1 வல்லினம் மிகும் இடங்கள் — Tamil Virtual Academy (degree course C021). URL: https://www.tamilvu.org/courses/degree/c021/c0214/html/c0214661.htm - [S24] Tamil Nadu State Board Tamil textbooks – exercise content (Class 5 இயல் 1.4 மரபுச்சொற்கள்; Class 6 இயல் 3.5 மொழிமுதல் இறுதி எழுத்துகள், 4.5 இன எழுத்துகள்; Class 7 இயல் 1.5 குற்றியலுகரம்; Class 8 இயல் 7.5 வல்லினம் மிகும் இடங்களும் மிகா இடங்களும்; Class 11 இயல் 3.6 பகுபத உறுப்புகள்) — SCERT Tamil Nadu (textbooks); consulted through third-party solution pages on studiestoday.com. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-5-tamil-chapter-1-4 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-3-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-6-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-7-tamil-chapter-1-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-8-tamil-chapter-7-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-11-tamil-chapter-3-6 - [S12] Tamil Nadu State Board Class 9 Tamil textbook (SCERT; printed by TNTBESC): இயல் 3.4 வல்லினம் மிகும் இடங்கள்; இயல் 4.5 வல்லினம் மிகா இடங்கள் — State Council of Educational Research and Training, Govt. of Tamil Nadu. URL: https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-4-5 ; https://www.studiestoday.com/samacheer-kalvi-solutions-for-class-9-tamil-chapter-3-4 ; https://tnschools.gov.in/scert?lang=en - [S07] A02115 வேற்றுமை - 1 and A02116 வேற்றுமை - 2 (lesson summaries) — Tamil Virtual Academy. URL: https://www.tamilvu.org/courses/degree/a021/a0211/html/a02115ea.htm ; https://www.tamilvu.org/courses/degree/a021/a0211/html/a02116ea.htm [sources: S20, S24, S12, S07]",
+         "rule_chosen_by": "matched_rule",
+         "scope_note": {
+          "code": "joining_only",
+          "en": "This rule checks only how the two words are joined, not their spelling.",
+          "ta": "இந்த விதி இரு சொற்களும் சேரும் இடத்தை மட்டுமே சரிபார்க்கிறது; சொற்களின் எழுத்துப்பிழையைச் சரிபார்க்கவில்லை."
+         }
+        }
+       }
+      ],
+      "possible_errors": [],
+      "notices": [
+       {
+        "code": "not_expert_validated",
+        "en": "The rules and corrections have not been validated by a Tamil expert.",
+        "ta": "விதிகளும் திருத்தங்களும் தமிழ் வல்லுநரால் சரிபார்க்கப்படவில்லை."
+       }
+      ]
+     },
+     "status_reasons": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+# Keep every file byte for byte: the knowledge base is checked by SHA-256 when it is loaded.
+* -text

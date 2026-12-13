@@ -1,0 +1,837 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "mozhi.response/1",
+ "type": "object",
+ "properties": {
+  "schema": {
+   "const": "mozhi.response/1"
+  },
+  "request_id": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "ok",
+    "degraded",
+    "failed"
+   ]
+  },
+  "unavailable_components": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "warnings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "code": {
+      "type": "string"
+     },
+     "en": {
+      "type": "string"
+     },
+     "ta": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "code",
+     "en",
+     "ta"
+    ]
+   }
+  },
+  "timings_s": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "number"
+   }
+  },
+  "versions": {
+   "type": "object",
+   "properties": {
+    "graph": {
+     "type": "string"
+    },
+    "pipeline": {
+     "type": "string"
+    },
+    "llm_config": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "graph",
+    "pipeline",
+    "llm_config"
+   ]
+  },
+  "result": {
+   "anyOf": [
+    {
+     "type": "object",
+     "properties": {
+      "schema": {
+       "const": "mozhi.output/3"
+      },
+      "original_text": {
+       "type": "string"
+      },
+      "corrected_text": {
+       "type": "string"
+      },
+      "status": {
+       "enum": [
+        "corrected",
+        "partly_corrected",
+        "possible_error",
+        "no_error_found",
+        "check_incomplete"
+       ]
+      },
+      "message": {
+       "type": "object",
+       "properties": {
+        "en": {
+         "type": "string"
+        },
+        "ta": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "en",
+        "ta"
+       ]
+      },
+      "detected_categories": {
+       "type": "array",
+       "items": {
+        "type": "object"
+       }
+      },
+      "errors": {
+       "type": "array",
+       "items": {
+        "type": "object"
+       }
+      },
+      "possible_errors": {
+       "type": "array",
+       "items": {
+        "type": "object"
+       }
+      },
+      "uncertainty": {
+       "type": "object",
+       "properties": {
+        "level": {
+         "enum": [
+          "low",
+          "medium",
+          "high"
+         ]
+        },
+        "reasons": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "level",
+        "reasons"
+       ]
+      },
+      "validation": {
+       "const": "not_validated_by_a_tamil_expert"
+      },
+      "trace": {
+       "type": "object"
+      }
+     },
+     "required": [
+      "schema",
+      "original_text",
+      "corrected_text",
+      "status",
+      "message",
+      "detected_categories",
+      "errors",
+      "possible_errors",
+      "uncertainty",
+      "validation",
+      "trace"
+     ]
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "display": {
+   "type": "object",
+   "properties": {
+    "schema": {
+     "const": "mozhi.display/1"
+    },
+    "outcome": {
+     "enum": [
+      "corrected",
+      "partly_corrected",
+      "possible_error",
+      "no_error_found",
+      "check_incomplete",
+      "failed"
+     ]
+    },
+    "message": {
+     "type": "object",
+     "properties": {
+      "en": {
+       "type": "string"
+      },
+      "ta": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "en",
+      "ta"
+     ]
+    },
+    "original_text": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "corrected_text": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "corrected_text_contains_ai_suggestions": {
+     "type": "boolean"
+    },
+    "corrected_text_rules_only": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "error_id": {
+        "type": "integer"
+       },
+       "incorrect_text": {
+        "type": "string"
+       },
+       "corrected_text": {
+        "type": "string"
+       },
+       "location": {
+        "type": "object",
+        "properties": {
+         "char_start": {
+          "type": "integer"
+         },
+         "char_end": {
+          "type": "integer"
+         },
+         "word_start": {
+          "type": "integer"
+         },
+         "word_end": {
+          "type": "integer"
+         }
+        },
+        "required": [
+         "char_start",
+         "char_end",
+         "word_start",
+         "word_end"
+        ]
+       },
+       "category": {
+        "type": "object",
+        "properties": {
+         "code": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "name_en": {
+          "type": "string"
+         },
+         "name_ta": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        },
+        "required": [
+         "code",
+         "name_en",
+         "name_ta"
+        ]
+       },
+       "correction": {
+        "type": "object",
+        "properties": {
+         "origin": {
+          "enum": [
+           "rule",
+           "ai"
+          ]
+         },
+         "label": {
+          "type": "object",
+          "properties": {
+           "code": {
+            "type": "string"
+           },
+           "en": {
+            "type": "string"
+           },
+           "ta": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "code",
+           "en",
+           "ta"
+          ]
+         },
+         "warning": {
+          "anyOf": [
+           {
+            "type": "object",
+            "properties": {
+             "code": {
+              "type": "string"
+             },
+             "en": {
+              "type": "string"
+             },
+             "ta": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "code",
+             "en",
+             "ta"
+            ]
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "independently_verified": {
+          "const": false
+         }
+        },
+        "required": [
+         "origin",
+         "label",
+         "warning",
+         "independently_verified"
+        ],
+        "allOf": [
+         {
+          "if": {
+           "properties": {
+            "origin": {
+             "const": "ai"
+            }
+           },
+           "required": [
+            "origin"
+           ]
+          },
+          "then": {
+           "properties": {
+            "warning": {
+             "type": "object",
+             "properties": {
+              "code": {
+               "type": "string"
+              },
+              "en": {
+               "type": "string"
+              },
+              "ta": {
+               "type": "string"
+              }
+             },
+             "required": [
+              "code",
+              "en",
+              "ta"
+             ]
+            }
+           }
+          }
+         }
+        ]
+       },
+       "explanation": {
+        "type": "object",
+        "properties": {
+         "kind": {
+          "enum": [
+           "rule_based",
+           "letter_template",
+           "ai_generated",
+           "none"
+          ]
+         },
+         "visibility": {
+          "enum": [
+           "shown",
+           "collapsed",
+           "unavailable"
+          ]
+         },
+         "toggle": {
+          "anyOf": [
+           {
+            "type": "object",
+            "properties": {
+             "code": {
+              "type": "string"
+             },
+             "en": {
+              "type": "string"
+             },
+             "ta": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "code",
+             "en",
+             "ta"
+            ]
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "message": {
+          "anyOf": [
+           {
+            "type": "object",
+            "properties": {
+             "code": {
+              "type": "string"
+             },
+             "en": {
+              "type": "string"
+             },
+             "ta": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "code",
+             "en",
+             "ta"
+            ]
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "warnings": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "code": {
+             "type": "string"
+            },
+            "en": {
+             "type": "string"
+            },
+            "ta": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "code",
+            "en",
+            "ta"
+           ]
+          }
+         },
+         "text_ta": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "steps": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "rule": {
+          "anyOf": [
+           {
+            "type": "object"
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "rule_id": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "source_reference": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "rule_chosen_by": {
+          "enum": [
+           "matched_rule",
+           "letter_change",
+           "ai_unverified",
+           null
+          ]
+         }
+        },
+        "required": [
+         "kind",
+         "visibility",
+         "toggle",
+         "message",
+         "warnings",
+         "text_ta",
+         "steps",
+         "rule",
+         "rule_id",
+         "source_reference",
+         "rule_chosen_by"
+        ],
+        "allOf": [
+         {
+          "if": {
+           "properties": {
+            "kind": {
+             "const": "rule_based"
+            }
+           },
+           "required": [
+            "kind"
+           ]
+          },
+          "then": {
+           "properties": {
+            "visibility": {
+             "const": "shown"
+            },
+            "text_ta": {
+             "type": "string"
+            },
+            "rule_id": {
+             "type": "string"
+            },
+            "source_reference": {
+             "type": "string"
+            },
+            "rule": {
+             "type": "object"
+            },
+            "steps": {
+             "minItems": 1
+            }
+           }
+          }
+         },
+         {
+          "if": {
+           "properties": {
+            "kind": {
+             "enum": [
+              "letter_template",
+              "ai_generated"
+             ]
+            }
+           },
+           "required": [
+            "kind"
+           ]
+          },
+          "then": {
+           "properties": {
+            "visibility": {
+             "const": "collapsed"
+            },
+            "toggle": {
+             "type": "object",
+             "properties": {
+              "code": {
+               "type": "string"
+              },
+              "en": {
+               "type": "string"
+              },
+              "ta": {
+               "type": "string"
+              }
+             },
+             "required": [
+              "code",
+              "en",
+              "ta"
+             ]
+            },
+            "warnings": {
+             "minItems": 1
+            },
+            "text_ta": {
+             "type": "string"
+            }
+           }
+          }
+         },
+         {
+          "if": {
+           "properties": {
+            "kind": {
+             "const": "none"
+            }
+           },
+           "required": [
+            "kind"
+           ]
+          },
+          "then": {
+           "properties": {
+            "visibility": {
+             "const": "unavailable"
+            },
+            "message": {
+             "type": "object",
+             "properties": {
+              "code": {
+               "type": "string"
+              },
+              "en": {
+               "type": "string"
+              },
+              "ta": {
+               "type": "string"
+              }
+             },
+             "required": [
+              "code",
+              "en",
+              "ta"
+             ]
+            },
+            "text_ta": {
+             "type": "null"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "required": [
+       "error_id",
+       "incorrect_text",
+       "corrected_text",
+       "location",
+       "category",
+       "correction",
+       "explanation"
+      ]
+     }
+    },
+    "possible_errors": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "category": {
+        "type": "object",
+        "properties": {
+         "code": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "name_en": {
+          "type": "string"
+         },
+         "name_ta": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        },
+        "required": [
+         "code",
+         "name_en",
+         "name_ta"
+        ]
+       },
+       "detected_by": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text",
+       "category",
+       "detected_by"
+      ]
+     }
+    },
+    "notices": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "code": {
+        "type": "string"
+       },
+       "en": {
+        "type": "string"
+       },
+       "ta": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "code",
+       "en",
+       "ta"
+      ]
+     }
+    }
+   },
+   "required": [
+    "schema",
+    "outcome",
+    "message",
+    "original_text",
+    "corrected_text",
+    "corrected_text_contains_ai_suggestions",
+    "corrected_text_rules_only",
+    "items",
+    "possible_errors",
+    "notices"
+   ]
+  }
+ },
+ "required": [
+  "schema",
+  "request_id",
+  "status",
+  "unavailable_components",
+  "warnings",
+  "timings_s",
+  "versions",
+  "result",
+  "display"
+ ],
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "failed"
+     }
+    },
+    "required": [
+     "status"
+    ]
+   },
+   "then": {
+    "properties": {
+     "result": {
+      "type": "null"
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "enum": [
+       "ok",
+       "degraded"
+      ]
+     }
+    },
+    "required": [
+     "status"
+    ]
+   },
+   "then": {
+    "properties": {
+     "result": {
+      "type": "object"
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "degraded"
+     }
+    },
+    "required": [
+     "status"
+    ]
+   },
+   "then": {
+    "properties": {
+     "warnings": {
+      "minItems": 1
+     }
+    }
+   }
+  }
+ ]
+}

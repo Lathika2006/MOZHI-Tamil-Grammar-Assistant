@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Credentials
+mozhi_secrets/
+*token*.json
+client_secret*.json
+credentials*.json
+.env
+*.pem
+*.key
+
+# Data, models and generated files
+dataset/
+*.safetensors
+*.bin
+*.pt
+*.joblib
+chroma/
+hf_cache/
+
+# System
+.DS_Store
+Thumbs.db
+.vscode/

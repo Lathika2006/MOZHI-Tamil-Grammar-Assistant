@@ -1,0 +1,18 @@
+v8.1.0 rebuilt {'exact': 0.3292, 'p_grapheme': 0.5, 'r_grapheme': 0.1373, 'f05_grapheme': 0.3271, 'f05_word': 0.3431, 'f05_loc': 0.5229, 'cer': 0.0639, 'false_correction': 0.0488, 'detect_r': 0.3, 'full': 14, 'FC': 2} | reported F0.5 0.3271
+v8.2.0 rebuilt {'exact': 0.5093, 'p_grapheme': 0.8205, 'r_grapheme': 0.4183, 'f05_grapheme': 0.6882, 'f05_word': 0.6828, 'f05_loc': 0.815, 'cer': 0.0454, 'false_correction': 0.0, 'detect_r': 0.5417, 'full': 41, 'FC': 0} | reported F0.5 0.6813
+rules {'exact': 0.4224, 'p_grapheme': 1.0, 'r_grapheme': 0.2941, 'f05_grapheme': 0.6757, 'f05_word': 0.6748, 'f05_loc': 0.6902, 'cer': 0.0475, 'false_correction': 0.0, 'detect_r': 0.35, 'full': 27, 'FC': 0}
+none {'exact': 0.2547, 'p_grapheme': 0.0, 'r_grapheme': 0.0, 'f05_grapheme': 0.0, 'f05_word': 0.0, 'f05_loc': 0.0, 'cer': 0.0641, 'false_correction': 0.0, 'detect_r': 0.0, 'full': 0, 'FC': 0}
+                      v8.2.0 - v8.1.0: n=161 dF0.5=0.361 CI [0.267, 0.461] p=0.0005 | dExact=0.180 p=0.0005 | exact gained/lost (29, 0, 3.725290298461914e-09)
+                      v8.2.0 - rules: n=161 dF0.5=0.012 CI [-0.046, 0.078] p=0.6957 | dExact=0.087 p=0.0005 | exact gained/lost (14, 0, 0.0001220703125)
+                      rules - v8.1.0: n=161 dF0.5=0.349 CI [0.212, 0.486] p=0.0005 | dExact=0.093 p=0.0230 | exact gained/lost (26, 11, 0.020073851919732988)
+tamilspell_unused     v8.2.0 - v8.1.0: n=41 dF0.5=0.158 CI [0.022, 0.306] p=0.1054 | dExact=0.024 p=1.0000 | exact gained/lost (1, 0, 1)
+tamilspell_unused     v8.2.0 - rules: n=41 dF0.5=0.132 CI [-0.005, 0.338] p=0.1484 | dExact=0.098 p=0.1264 | exact gained/lost (4, 0, 0.125)
+   rules {'exact': 0.2439, 'p_grapheme': 1.0, 'r_grapheme': 0.1224, 'f05_grapheme': 0.411, 'f05_word': 0.4286, 'f05_loc': 0.4286, 'cer': 0.0777, 'false_correction': 0.0, 'detect_r': 0.1875, 'full': 1, 'FC': 0}
+real_phrases          v8.2.0 - v8.1.0: n=37 dF0.5=0.580 CI [0.319, 0.783] p=0.0055 | dExact=0.216 p=0.0055 | exact gained/lost (8, 0, 0.0078125)
+real_phrases          v8.2.0 - rules: n=37 dF0.5=-0.122 CI [-0.215, 0.0] p=0.2634 | dExact=0.000 p=1.0000 | exact gained/lost (0, 0, 1)
+   rules {'exact': 0.5405, 'p_grapheme': 1.0, 'r_grapheme': 0.32, 'f05_grapheme': 0.7018, 'f05_word': 0.7018, 'f05_loc': 0.7018, 'cer': 0.0395, 'false_correction': 0.0, 'detect_r': 0.32, 'full': 8, 'FC': 0}
+drafted_v2            v8.2.0 - v8.1.0: n=83 dF0.5=0.418 CI [0.289, 0.569] p=0.0005 | dExact=0.241 p=0.0005 | exact gained/lost (20, 0, 1.9073486328125e-06)
+drafted_v2            v8.2.0 - rules: n=83 dF0.5=0.023 CI [-0.047, 0.094] p=0.4988 | dExact=0.120 p=0.0020 | exact gained/lost (10, 0, 0.001953125)
+   rules {'exact': 0.4578, 'p_grapheme': 1.0, 'r_grapheme': 0.3924, 'f05_grapheme': 0.7635, 'f05_word': 0.7538, 'f05_loc': 0.7789, 'cer': 0.0361, 'false_correction': 0.0, 'detect_r': 0.4444, 'full': 18, 'FC': 0}
+rule word edits Counter({'tp': 44, 'fp': 1, 'tamilspell_unused': 0, 'real_phrases': 0, 'drafted_v2': 0})
+{'SE_VD': {'n': 13, '8.1': 5, '8.2': 10, 'rules': 7}, 'RWE_M': {'n': 6, '8.1': 1, '8.2': 1, 'rules': 0}, 'RWE_KN': {'n': 8, '8.1': 1, '8.2': 1, 'rules': 0}, 'NWE_TPN': {'n': 6, '8.1': 0, '8.2': 0, 'rules': 0}, 'NWE_DEL': {'n': 9, '8.1': 1, '8.2': 1, 'rules': 0}, 'NWE_SUB': {'n': 16, '8.1': 0, '8.2': 0, 'rules': 0}, 'NWE_INS': {'n': 7, '8.1': 5, '8.2': 5, 'rules': 1}, 'multi': {'n': 19, '8.1': 0, '8.2': 4, 'rules': 1}, 'correct': {'n': 41, '8.1': 39, '8.2': 41, 'rules': 41}, 'SE_VA': {'n': 32, '8.1': 0, '8.2': 18, 'rules': 18}, 'OTHER': {'n': 4, '8.1': 1, '8.2': 1, 'rules': 0}}
